@@ -31,12 +31,12 @@
     <text x="0" y="0">
       <tspan class="prompt">charlie@sycatle</tspan><tspan class="cmd">:</tspan><tspan class="accent">~</tspan><tspan class="cmd">$ whoami</tspan>
     </text>
-    <text x="0" y="26" class="out">&gt; développeur full stack · typescript · rust · php · angers</text>
+    <text x="0" y="26" class="out">&gt; développeur freelance · apps &amp; saas pour fondateurs</text>
 
     <text x="0" y="64">
       <tspan class="prompt">charlie@sycatle</tspan><tspan class="cmd">:</tspan><tspan class="accent">~</tspan><tspan class="cmd">$ ls projects/</tspan>
     </text>
-    <text x="0" y="90" class="out">&gt; whispee   local-jarvis   curriculum-generator   syacode</text>
+    <text x="0" y="90" class="out">&gt; billcoast   tomorrow-code   hammer-mcp   local-jarvis</text>
 
     <text x="0" y="128">
       <tspan class="prompt">charlie@sycatle</tspan><tspan class="cmd">:</tspan><tspan class="accent">~</tspan><tspan class="cmd">$ git log --merged</tspan>
@@ -46,7 +46,7 @@
     <text x="0" y="192">
       <tspan class="prompt">charlie@sycatle</tspan><tspan class="cmd">:</tspan><tspan class="accent">~</tspan><tspan class="cmd">$ cat now.md</tspan>
     </text>
-    <text x="0" y="218" class="out">&gt; disponible · CDI · dès novembre 2026 · angers</text>
+    <text x="0" y="218" class="out">&gt; je construis, et je te dis tout · sycode.fr</text>
 
     <text x="0" y="256">
       <tspan class="prompt">charlie@sycatle</tspan><tspan class="cmd">:</tspan><tspan class="accent">~</tspan><tspan class="cmd">$ </tspan>

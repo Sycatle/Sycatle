@@ -1,32 +1,31 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="charlie@sycatle : développeur full stack à Angers (TypeScript, Rust, PHP), PR fusionnées sur obscura, gmod-glide et wayland-mcp, disponible pour un CDI dès novembre 2026" width="100%" />
+  <img src="./assets/hero.svg" alt="charlie@sycatle : développeur freelance, apps et SaaS pour fondateurs ; projets Billcoast, tomorrow-code, hammer-mcp, local-jarvis ; PR fusionnées sur obscura, gmod-glide et wayland-mcp" width="100%" />
 </div>
 
-> **Charlie Dallier-Wood** — développeur full stack (TypeScript, Rust, PHP) basé à Angers. Je reprends des produits existants, je les mets en production avec tests et CI, et je travaille avec des agents IA grâce à des workflows documentés. **Disponible pour un CDI dès novembre 2026.**
+> **Charlie Dallier-Wood**, développeur freelance à Angers. Je transforme ton idée ou ton prototype en app qui tient en production.
 
-### Ma façon de travailler avec l'IA
+### Ce que je fais pour toi
 
-Pas au coup par coup : un dispositif que je peux montrer.
+- **Ton prototype fait avec l'IA ou en no-code** (Lovable, Bolt, Bubble…) : je l'audite, je le sécurise et je le mets en production.
+- **Ton app ou ton SaaS de zéro** : du cadrage à la mise en ligne, livré petit et souvent, avec tests et CI.
+- **Au forfait par projet, prix publics** : [sycode.fr/services](https://sycode.fr/services).
 
-- **Instructions de projet** (`CLAUDE.md`) et **décisions d'architecture documentées** pour garder un agent dans les rails : 14 ADR sur un SaaS client livré en 6 semaines.
-- **Tests et CI à chaque modification** : le filet de sécurité du code généré.
-- **Serveurs MCP** que je développe et utilise : [hammer-mcp](https://github.com/ProjectSocietyStudio/hammer-mcp) (cartes Source Engine), [wayland-mcp](https://github.com/kurojs/wayland-mcp) (contribution).
-- **Syacode** : [mon fork d'OpenCode](https://github.com/Sycatle/opencode) optimisé pour le coût en tokens (−47 % sur les définitions d'outils, −52 % sur la liste des skills, cache de prompt préservé).
+Résultats : 80 écrans en production en 6 semaines pour un SaaS de pilotage de marges, un MVP repris d'un autre prestataire audité en 72 h puis mis en production, une app publiée sur l'App Store et Google Play. [Études de cas](https://sycode.fr/blog/format/case-study).
 
-### Projets
+**[Réserver un appel de 30 min, offert](https://sycode.fr/go)**
 
-- **[whispee](https://github.com/Sycatle/whispee)** — messagerie chiffrée de bout en bout sur MLS (RFC 9420). Noyau Rust compilé en WebAssembly, serveur Axum, client React. Projet d'apprentissage.
-- **[local-jarvis](https://github.com/Sycatle/local-jarvis)** — assistant vocal 100 % local pour Linux (Rust, systemd, D-Bus, Whisper, Qwen2.5, Kokoro).
-- **[curriculum-generator](https://github.com/Sycatle/curriculum-generator)** — générateur de CV auto-hébergé : aperçu PDF en direct, score ATS et export DOCX.
-- **[asap-website-builder](https://github.com/Sycatle/asap-website-builder)** — un site professionnel en quelques minutes, auto-hébergeable.
-- **[deviso.pro](https://deviso.pro)** — SaaS de devis et factures pour paysagistes.
+### Ce que je construis
 
-### Contributions open source
+- **Billcoast** : un logiciel de facturation électronique pour freelances et TPE. En construction.
+- **[tomorrow-code](https://github.com/tomorrow-dev/tomorrow-code)** : un agent de code compatible Claude Code, multi-fournisseur, écrit en Rust.
+- **[tomorrow-skills](https://github.com/tomorrow-dev/tomorrow-skills)** : la discipline d'une équipe expérimentée (cadrage, TDD, revue, livraison) en skills pour agents de code.
 
-- **[obscura](https://github.com/h4ckf0r0day/obscura)** (28 000+ étoiles) — 3 PR fusionnées, dont un correctif d'abandon V8 sous connexions CDP concurrentes.
-- **[gmod-glide](https://github.com/StyledStrike/gmod-glide)** — 4 PR fusionnées.
-- **[wayland-mcp](https://github.com/kurojs/wayland-mcp)** — PR fusionnée : sélection du backend par capacités et prise en charge de COSMIC.
+### Open source
 
-**Stack** — TypeScript · React · Next.js · React Native · PHP · Rust (Axum) · PostgreSQL · Docker · GitHub Actions · Playwright · Vitest · Claude Code · MCP
+- **[hammer-mcp](https://github.com/Sycatle/hammer-mcp)** : serveur MCP pour les cartes Source Engine.
+- **[local-jarvis](https://github.com/Sycatle/local-jarvis)** : assistant vocal 100 % local pour Linux, en Rust.
+- **Contributions** : 3 PR fusionnées sur [obscura](https://github.com/h4ckf0r0day/obscura) (28 000+ étoiles), 4 sur [gmod-glide](https://github.com/StyledStrike/gmod-glide), 1 sur [wayland-mcp](https://github.com/kurojs/wayland-mcp).
 
-[LinkedIn](https://www.linkedin.com/in/charliedallierwood/) · [charlie@sycode.fr](mailto:charlie@sycode.fr) · [Études de cas](https://sycode.fr/case-studies)
+**Stack** : TypeScript · React · Next.js · React Native · Rust (Axum) · PostgreSQL · Docker · GitHub Actions · Playwright · Vitest · Claude Code · MCP
+
+Je construis, et je te dis tout : [TikTok](https://www.tiktok.com/@sycatle.dev) · [Instagram](https://www.instagram.com/sycatle.dev/) · [YouTube](https://www.youtube.com/@SycatleTech) · [LinkedIn](https://www.linkedin.com/in/charliedallierwood/) · [charlie@sycode.fr](mailto:charlie@sycode.fr)
